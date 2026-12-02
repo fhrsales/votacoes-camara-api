@@ -1,6 +1,10 @@
 {
-  "generatedAt": "2026-12-02T07:07:31.740Z",
+  "generatedAt": "2026-12-02T22:16:22.676Z",
   "meses": [
+    {
+      "value": "2026-12",
+      "label": "Dezembro 2026"
+    },
     {
       "value": "2026-11",
       "label": "Novembro 2026"

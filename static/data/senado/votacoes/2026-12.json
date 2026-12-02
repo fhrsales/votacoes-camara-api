@@ -1,5 +1,26 @@
 {
   "mes": "2026-12",
-  "generatedAt": "2026-12-02T07:07:31.740Z",
-  "votacoes": []
+  "generatedAt": "2026-12-02T22:16:22.676Z",
+  "votacoes": [
+    {
+      "id": "7122",
+      "data": "2026-12-02",
+      "dataHoraRegistro": "2026-12-02T00:00:00",
+      "sequencial": 4436,
+      "siglaOrgao": "PLEN",
+      "identificacao": "PEC 1/2025",
+      "descricao": "Aprovado. Votação nominal da Proposta de Emenda à Constituição nº 1, de 2025, nos termos do parecer da Comissão Diretora, em segundo turno.",
+      "hasResultado": true
+    },
+    {
+      "id": "7121",
+      "data": "2026-12-02",
+      "dataHoraRegistro": "2026-12-02T00:00:00",
+      "sequencial": 4435,
+      "siglaOrgao": "PLEN",
+      "identificacao": "PEC 1/2025",
+      "descricao": "Aprovado. Votação nominal da Proposta de Emenda à Constituição nº 1, de 2025, nos termos dos pareceres, em primeiro turno.",
+      "hasResultado": true
+    }
+  ]
 }

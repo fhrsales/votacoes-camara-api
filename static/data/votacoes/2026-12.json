@@ -1,0 +1,20 @@
+{
+  "mes": "2026-12",
+  "generatedAt": "2026-12-02T22:15:27.929Z",
+  "votacoes": [
+    {
+      "id": "2636164-37",
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2636164-37",
+      "data": "2026-12-02",
+      "dataHoraRegistro": "2026-12-02T18:33:41",
+      "siglaOrgao": "PLEN",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85597",
+      "proposicaoObjeto": null,
+      "uriProposicaoObjeto": null,
+      "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 3.402, de 2026, adotado pelo relator da Comissão de Ciência, Tecnologia e Inovação. Sim: 295; Não: 114; Abstenção: 1; Total: 410.",
+      "aprovacao": 1,
+      "hasResultado": true
+    }
+  ]
+}
