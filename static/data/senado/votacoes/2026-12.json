@@ -1,7 +1,17 @@
 {
   "mes": "2026-12",
-  "generatedAt": "2026-12-02T22:16:22.676Z",
+  "generatedAt": "2026-12-03T11:51:56.172Z",
   "votacoes": [
+    {
+      "id": "7123",
+      "data": "2026-12-02",
+      "dataHoraRegistro": "2026-12-02T00:00:00",
+      "sequencial": 4437,
+      "siglaOrgao": "PLEN",
+      "identificacao": "PL 6461/2019",
+      "descricao": "Aprovado. Votação nominal da Emenda nº 16 ao Projeto de Lei nº 6.461, de 2019, destacada.",
+      "hasResultado": true
+    },
     {
       "id": "7122",
       "data": "2026-12-02",
