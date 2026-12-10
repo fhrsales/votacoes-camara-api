@@ -1,7 +1,17 @@
 {
   "mes": "2026-12",
-  "generatedAt": "2026-12-09T12:12:47.023Z",
+  "generatedAt": "2026-12-10T00:16:47.650Z",
   "votacoes": [
+    {
+      "id": "7124",
+      "data": "2026-12-09",
+      "dataHoraRegistro": "2026-12-09T00:00:00",
+      "sequencial": 4438,
+      "siglaOrgao": "PLEN",
+      "identificacao": "PLP 80/2026",
+      "descricao": "Aprovado. Votação nominal do Projeto de Lei Complementar nº 80, de 2026, nos termos do parecer.",
+      "hasResultado": true
+    },
     {
       "id": "7123",
       "data": "2026-12-02",
