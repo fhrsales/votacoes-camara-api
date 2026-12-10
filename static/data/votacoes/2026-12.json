@@ -1,7 +1,21 @@
 {
   "mes": "2026-12",
-  "generatedAt": "2026-12-09T12:11:18.913Z",
+  "generatedAt": "2026-12-10T14:56:24.580Z",
   "votacoes": [
+    {
+      "id": "2662639-49",
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-49",
+      "data": "2026-12-09",
+      "dataHoraRegistro": "2026-12-09T22:20:37",
+      "siglaOrgao": "PLEN",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85690",
+      "proposicaoObjeto": null,
+      "uriProposicaoObjeto": null,
+      "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 6.155, de 2026, adotado pelo relator da Comissão de Comunicação, ressalvados os destaques. Sim: 361; Não: 122; Abstenção: 2; Total: 485.",
+      "aprovacao": 1,
+      "hasResultado": true
+    },
     {
       "id": "2662802-8",
       "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662802-8",
