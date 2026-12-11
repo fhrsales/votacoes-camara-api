@@ -1,7 +1,37 @@
 {
   "mes": "2026-12",
-  "generatedAt": "2026-12-10T14:58:21.837Z",
+  "generatedAt": "2026-12-11T02:49:00.660Z",
   "votacoes": [
+    {
+      "id": "7128",
+      "data": "2026-12-10",
+      "dataHoraRegistro": "2026-12-10T00:00:00",
+      "sequencial": 4442,
+      "siglaOrgao": "PLEN",
+      "identificacao": "PL 6155/2026",
+      "descricao": "Aprovado. Votação nominal do Projeto de Lei nº 6.155, de 2026, nos termos do parecer, ressalvados os destaques.",
+      "hasResultado": true
+    },
+    {
+      "id": "7127",
+      "data": "2026-12-10",
+      "dataHoraRegistro": "2026-12-10T00:00:00",
+      "sequencial": 4441,
+      "siglaOrgao": "PLEN",
+      "identificacao": "PEC 26/2026",
+      "descricao": "Aprovado. Votação nominal da Proposta de Emenda à Constituição nº 26, de 2026, nos termos do parecer da Comissão Diretora (2º Turno).",
+      "hasResultado": true
+    },
+    {
+      "id": "7126",
+      "data": "2026-12-10",
+      "dataHoraRegistro": "2026-12-10T00:00:00",
+      "sequencial": 4440,
+      "siglaOrgao": "PLEN",
+      "identificacao": "PEC 26/2026",
+      "descricao": "Aprovado. Votação nominal da Emenda nº 4 (Substitutivo) à PEC nº 26/2026, nos termos do parecer, com as adequações redacionais do Relator (1º Turno).",
+      "hasResultado": true
+    },
     {
       "id": "7125",
       "data": "2026-12-09",

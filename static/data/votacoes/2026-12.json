@@ -1,7 +1,35 @@
 {
   "mes": "2026-12",
-  "generatedAt": "2026-12-10T14:56:24.580Z",
+  "generatedAt": "2026-12-11T02:47:31.807Z",
   "votacoes": [
+    {
+      "id": "2119881-412",
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-412",
+      "data": "2026-12-10",
+      "dataHoraRegistro": "2026-12-10T23:29:11",
+      "siglaOrgao": "PLEN",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85715",
+      "proposicaoObjeto": null,
+      "uriProposicaoObjeto": null,
+      "descricao": "Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 26, de 2026, ressalvados os destaques. Sim: 356; Não: 116; Abstenção: 3; Total: 475.",
+      "aprovacao": 1,
+      "hasResultado": true
+    },
+    {
+      "id": "2119881-410",
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-410",
+      "data": "2026-12-10",
+      "dataHoraRegistro": "2026-12-10T23:06:37",
+      "siglaOrgao": "PLEN",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85715",
+      "proposicaoObjeto": null,
+      "uriProposicaoObjeto": null,
+      "descricao": "Aprovada a Preferência. Sim: 339; Não: 102; Total: 441.",
+      "aprovacao": 1,
+      "hasResultado": true
+    },
     {
       "id": "2662639-49",
       "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-49",
