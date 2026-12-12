@@ -1,7 +1,49 @@
 {
   "mes": "2026-12",
-  "generatedAt": "2026-12-11T15:57:25.295Z",
+  "generatedAt": "2026-12-12T02:40:33.170Z",
   "votacoes": [
+    {
+      "id": "2119881-463",
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-463",
+      "data": "2026-12-11",
+      "dataHoraRegistro": "2026-12-11T13:45:55",
+      "siglaOrgao": "PLEN",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85725",
+      "proposicaoObjeto": null,
+      "uriProposicaoObjeto": null,
+      "descricao": "Mantido o texto. Sim: 342; Não: 145; Abstenção: 3; Total: 490.",
+      "aprovacao": null,
+      "hasResultado": true
+    },
+    {
+      "id": "2119881-459",
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-459",
+      "data": "2026-12-11",
+      "dataHoraRegistro": "2026-12-11T13:14:26",
+      "siglaOrgao": "PLEN",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85725",
+      "proposicaoObjeto": null,
+      "uriProposicaoObjeto": null,
+      "descricao": "Mantido o texto. Sim: 360; Não: 104; Total: 464.",
+      "aprovacao": null,
+      "hasResultado": true
+    },
+    {
+      "id": "2119881-457",
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-457",
+      "data": "2026-12-11",
+      "dataHoraRegistro": "2026-12-11T13:04:09",
+      "siglaOrgao": "PLEN",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85725",
+      "proposicaoObjeto": null,
+      "uriProposicaoObjeto": null,
+      "descricao": "Suprimido o texto. Sim: 14; Não: 418; Abstenção: 1; Total: 433.",
+      "aprovacao": null,
+      "hasResultado": true
+    },
     {
       "id": "2119881-454",
       "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-454",
