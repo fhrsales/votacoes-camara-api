@@ -1,7 +1,49 @@
 {
   "mes": "2026-12",
-  "generatedAt": "2026-12-16T04:27:53.557Z",
+  "generatedAt": "2026-12-16T19:32:35.196Z",
   "votacoes": [
+    {
+      "id": "2234260-208",
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2234260-208",
+      "data": "2026-12-16",
+      "dataHoraRegistro": "2026-12-16T14:45:54",
+      "siglaOrgao": "PLEN",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+      "proposicaoObjeto": null,
+      "uriProposicaoObjeto": null,
+      "descricao": "Aprovada a Emenda do Senado Federal ao Projeto de Lei nº 6.461, de 2019. Sim: 243; Não: 155; Total: 398.",
+      "aprovacao": 1,
+      "hasResultado": true
+    },
+    {
+      "id": "2234260-206",
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2234260-206",
+      "data": "2026-12-16",
+      "dataHoraRegistro": "2026-12-16T14:32:34",
+      "siglaOrgao": "PLEN",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+      "proposicaoObjeto": null,
+      "uriProposicaoObjeto": null,
+      "descricao": "Rejeitado o Requerimento. Sim: 79; Não: 240; Total: 319.",
+      "aprovacao": 0,
+      "hasResultado": true
+    },
+    {
+      "id": "2665839-7",
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2665839-7",
+      "data": "2026-12-16",
+      "dataHoraRegistro": "2026-12-16T14:16:11",
+      "siglaOrgao": "PLEN",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+      "proposicaoObjeto": "REQ 4689/2026",
+      "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665839",
+      "descricao": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 298; Não: 154; Abstenção: 2; Total: 454.",
+      "aprovacao": 1,
+      "hasResultado": true
+    },
     {
       "id": "2617268-38",
       "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2617268-38",
