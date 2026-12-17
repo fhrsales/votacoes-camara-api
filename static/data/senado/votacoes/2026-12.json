@@ -1,7 +1,57 @@
 {
   "mes": "2026-12",
-  "generatedAt": "2026-12-16T19:34:38.250Z",
+  "generatedAt": "2026-12-17T06:48:18.874Z",
   "votacoes": [
+    {
+      "id": "7136",
+      "data": "2026-12-16",
+      "dataHoraRegistro": "2026-12-16T00:00:00",
+      "sequencial": 4448,
+      "siglaOrgao": "PLEN",
+      "identificacao": "PLP 342/2026",
+      "descricao": "Aprovado. Votação nominal do Projeto de Lei Complementar nº 342, de 2026, nos termos do parecer.",
+      "hasResultado": true
+    },
+    {
+      "id": "7135",
+      "data": "2026-12-16",
+      "dataHoraRegistro": "2026-12-16T00:00:00",
+      "sequencial": 4447,
+      "siglaOrgao": "PLEN",
+      "identificacao": "PLP 150/2022",
+      "descricao": "Aprovado. Votação nominal do Projeto de Lei Complementar nº 150, de 2022.",
+      "hasResultado": true
+    },
+    {
+      "id": "7134",
+      "data": "2026-12-16",
+      "dataHoraRegistro": "2026-12-16T00:00:00",
+      "sequencial": 4446,
+      "siglaOrgao": "PLEN",
+      "identificacao": "PLP 321/2026",
+      "descricao": "Aprovado. Votação nominal do Projeto de Lei Complementar nº 321, de 2026, nos termos do parecer.",
+      "hasResultado": true
+    },
+    {
+      "id": "7133",
+      "data": "2026-12-16",
+      "dataHoraRegistro": "2026-12-16T00:00:00",
+      "sequencial": 4445,
+      "siglaOrgao": "PLEN",
+      "identificacao": "PLP 45/2026",
+      "descricao": "Aprovado. Votação nominal do Projeto de Lei Complementar nº 45, de 2026, nos termos dos pareceres.",
+      "hasResultado": true
+    },
+    {
+      "id": "7132",
+      "data": "2026-12-16",
+      "dataHoraRegistro": "2026-12-16T00:00:00",
+      "sequencial": 4444,
+      "siglaOrgao": "PLEN",
+      "identificacao": "PL 4675/2025",
+      "descricao": "Aprovado. Votação nominal do Projeto de Lei nº 4.675, de 2025, nos termos do parecer, ressalvados os destaques.",
+      "hasResultado": true
+    },
     {
       "id": "7129",
       "data": "2026-12-15",

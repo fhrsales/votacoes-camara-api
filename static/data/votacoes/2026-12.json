@@ -1,7 +1,49 @@
 {
   "mes": "2026-12",
-  "generatedAt": "2026-12-16T19:32:35.196Z",
+  "generatedAt": "2026-12-17T06:46:40.503Z",
   "votacoes": [
+    {
+      "id": "749470-479",
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/749470-479",
+      "data": "2026-12-16",
+      "dataHoraRegistro": "2026-12-17T00:07:08",
+      "siglaOrgao": "PLEN",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+      "proposicaoObjeto": null,
+      "uriProposicaoObjeto": null,
+      "descricao": "Mantido o texto. Sim: 221; Não: 129; Abstenção: 3; Total: 353.",
+      "aprovacao": null,
+      "hasResultado": true
+    },
+    {
+      "id": "2639692-58",
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2639692-58",
+      "data": "2026-12-16",
+      "dataHoraRegistro": "2026-12-16T22:06:14",
+      "siglaOrgao": "PLEN",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+      "proposicaoObjeto": null,
+      "uriProposicaoObjeto": null,
+      "descricao": "Aprovada a Preferência. Sim: 245; Não: 206; Abstenção: 2; Total: 453.",
+      "aprovacao": 1,
+      "hasResultado": true
+    },
+    {
+      "id": "2364109-60",
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2364109-60",
+      "data": "2026-12-16",
+      "dataHoraRegistro": "2026-12-16T18:38:11",
+      "siglaOrgao": "PLEN",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+      "proposicaoObjeto": null,
+      "uriProposicaoObjeto": null,
+      "descricao": "Aprovado o Substitutivo do Senado Federal ao Projeto de Lei nº 2.720, de 2023, exceto a parte em que suprime parcialmente o artigo primeiro do texto aprovado pela Câmara. Sim: 410; Não: 19; Abstenção: 7; Total: 436.",
+      "aprovacao": 1,
+      "hasResultado": true
+    },
     {
       "id": "2234260-208",
       "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2234260-208",
