@@ -1,7 +1,35 @@
 {
   "mes": "2026-12",
-  "generatedAt": "2026-12-17T06:46:40.503Z",
+  "generatedAt": "2026-12-21T19:16:25.997Z",
   "votacoes": [
+    {
+      "id": "2579088-31",
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2579088-31",
+      "data": "2026-12-21",
+      "dataHoraRegistro": "2026-12-21T14:04:37",
+      "siglaOrgao": "PLEN",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85802",
+      "proposicaoObjeto": null,
+      "uriProposicaoObjeto": null,
+      "descricao": "Mantido o texto. Sim: 400; Não: 13; Abstenção: 1; Total: 414.",
+      "aprovacao": null,
+      "hasResultado": true
+    },
+    {
+      "id": "2579088-28",
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2579088-28",
+      "data": "2026-12-21",
+      "dataHoraRegistro": "2026-12-21T13:56:01",
+      "siglaOrgao": "PLEN",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85802",
+      "proposicaoObjeto": null,
+      "uriProposicaoObjeto": null,
+      "descricao": "Aprovado o Substitutivo ao Projeto de Lei Complementar nº 226, de 2025, adotado pelo relator da Comissão de Saúde, ressalvado o destaque. Sim: 385; Não: 6; Abstenção: 1; Total: 392.",
+      "aprovacao": 1,
+      "hasResultado": true
+    },
     {
       "id": "749470-479",
       "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/749470-479",
